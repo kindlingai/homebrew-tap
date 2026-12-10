@@ -6,12 +6,14 @@ Official Homebrew tap for Kindling AI command-line tools.
 
 ```sh
 brew tap kindlingai/tap
+brew trust kindlingai/tap
 brew install kindling
 ```
 
-Or install in one command:
+Or install in one step after trusting the tap:
 
 ```sh
+brew trust kindlingai/tap
 brew install kindlingai/tap/kindling
 ```
 
