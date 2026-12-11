@@ -3,26 +3,26 @@
 class Kindling < Formula
   desc "CLI and local inference host daemon for tesserax"
   homepage "https://kindlingai.dev"
-  version "0.3.2"
+  version "0.3.3"
   license any_of: ["MIT", "Apache-2.0"]
 
   # Release automation updates version and sha256 digests when a stable v* tag is published.
   on_macos do
     on_arm do
       url "https://github.com/kindlingai/cli/releases/download/v#{version}/kindling-#{version}-darwin-arm64.tar.gz"
-      sha256 "d42f409ee7fe42174e560a07b438d5601e618d2a5b3c22578591eb3209da2589"
+      sha256 "a8170d4fe6a47ec762ed886327dac519ebd7057b2a3536c4b5fb4cbafd0de448"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/kindlingai/cli/releases/download/v#{version}/kindling-#{version}-linux-arm64.tar.gz"
-      sha256 "50d780c33b429244917e65bc52b87f5ddf95f7c7a36a73e95fc679b56ee80af3"
+      sha256 "9bd01e298f4c2bb9762e2577c447f57f62694d03014871548a81d5bc080e9da7"
     end
 
     on_intel do
       url "https://github.com/kindlingai/cli/releases/download/v#{version}/kindling-#{version}-linux-x64.tar.gz"
-      sha256 "eaf297cd378a431942425ec3917e646bae431d4f58466931cbb76b9b4e541e57"
+      sha256 "7cc3554f79a57b97b418d4e080fddcec5e263649a5e7e7693dd41a51f04a1896"
     end
   end
 
