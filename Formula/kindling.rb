@@ -10,19 +10,19 @@ class Kindling < Formula
   on_macos do
     on_arm do
       url "https://github.com/kindlingai/cli/releases/download/v#{version}/kindling-#{version}-darwin-arm64.tar.gz"
-      sha256 "50d3d074ad26ae9af429593fc0638162c1c9482059b37ad5688a92ef6034ab8f"
+      sha256 "8c7a3c358d7d25d8b174bb86e522d9e5a7d0a6508ebb6728a21ebdddc6bd526c"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/kindlingai/cli/releases/download/v#{version}/kindling-#{version}-linux-arm64.tar.gz"
-      sha256 "5731dade4c6a03627246e4be83b59a7919dc589b59457e914c394cbfbd9204d4"
+      sha256 "6c8ab411dee712c627fc12c2b94e50be94022a67fe3d0d9a97f844787e1ea01a"
     end
 
     on_intel do
       url "https://github.com/kindlingai/cli/releases/download/v#{version}/kindling-#{version}-linux-x64.tar.gz"
-      sha256 "7cead0ffed3733556357c6bc3b38c9f6c37d08d4a6e2273f56dce9fea1f68d0b"
+      sha256 "902b0e5968b369a2f5a209f5906eacfbdf75303b7e596a710ed830c195cc03fd"
     end
   end
 
