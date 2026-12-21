@@ -4,25 +4,25 @@
 class KindlingCanary < Formula
   desc "CLI and local inference host daemon for tesserax (canary channel)"
   homepage "https://kindlingai.dev"
-  version "0.8.0"
+  version "0.8.1"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
       url "https://github.com/kindlingai/cli/releases/download/v#{version}/kindling-#{version}-darwin-arm64.tar.gz"
-      sha256 "4d4a89139d8e3adfda6806cebd7f3e6a00292043194c91f3e27c13de140f1522"
+      sha256 "ffc6369f6666f79b2d12c69f0f79dbc42522cef029432824c0d2852ed1b88af3"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/kindlingai/cli/releases/download/v#{version}/kindling-#{version}-linux-arm64.tar.gz"
-      sha256 "56af09e97404d2776a31e1c30b36bb5ece33a4d8cdf4d1ae5e48a318e058b3f2"
+      sha256 "ed1f3b17b5b2c2b6e7afeb7463b9c169b6efbb89b180d7b115768dbba5d3ceef"
     end
 
     on_intel do
       url "https://github.com/kindlingai/cli/releases/download/v#{version}/kindling-#{version}-linux-x64.tar.gz"
-      sha256 "09133635e16297c4c5587824017359c6b4e73c1d1434f71eabd6c9c7034fc65f"
+      sha256 "021a35eb7cbe51470645b786e0659b060956a0ad99918276c97bb61dea62dd03"
     end
   end
 
